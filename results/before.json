@@ -1,0 +1,6125 @@
+{
+ "adapter": null,
+ "n": 1000,
+ "strict_accuracy": 0.319,
+ "lenient_accuracy": 0.319,
+ "reply_is_a_listed_class": 0.966,
+ "chance": 0.02,
+ "per_class_strict": {
+  "aircraft carrier": 0.0,
+  "anvil": 0.5,
+  "bat": 0.2,
+  "bird": 0.75,
+  "bottlecap": 0.35,
+  "bus": 0.85,
+  "bush": 0.4,
+  "cactus": 0.3,
+  "cake": 0.45,
+  "circle": 0.8,
+  "coffee cup": 0.95,
+  "envelope": 0.9,
+  "fence": 0.05,
+  "fork": 0.7,
+  "garden": 0.0,
+  "grapes": 0.45,
+  "grass": 0.0,
+  "hexagon": 0.25,
+  "hurricane": 0.15,
+  "jail": 0.0,
+  "keyboard": 0.15,
+  "light bulb": 0.35,
+  "lighter": 0.55,
+  "matches": 0.0,
+  "mermaid": 0.1,
+  "necklace": 0.1,
+  "owl": 0.35,
+  "palm tree": 0.45,
+  "pear": 0.55,
+  "pig": 0.35,
+  "pliers": 0.05,
+  "remote control": 0.05,
+  "river": 0.0,
+  "sandwich": 0.25,
+  "scissors": 0.4,
+  "sheep": 0.4,
+  "shovel": 0.75,
+  "sleeping bag": 0.0,
+  "snowman": 0.55,
+  "squiggle": 0.85,
+  "stairs": 0.1,
+  "stethoscope": 0.35,
+  "swing set": 0.0,
+  "tent": 0.15,
+  "tiger": 0.0,
+  "toaster": 0.0,
+  "tooth": 0.55,
+  "tractor": 0.3,
+  "trumpet": 0.15,
+  "yoga": 0.05
+ },
+ "top_wrong_replies": [
+  [
+   "squiggle",
+   141
+  ],
+  [
+   "fork",
+   80
+  ],
+  [
+   "anvil",
+   76
+  ],
+  [
+   "bird",
+   70
+  ],
+  [
+   "bottlecap",
+   59
+  ],
+  [
+   "Envelope",
+   33
+  ],
+  [
+   "circle",
+   24
+  ],
+  [
+   "knife",
+   22
+  ],
+  [
+   "lighter",
+   17
+  ],
+  [
+   "bush",
+   17
+  ],
+  [
+   "bat",
+   16
+  ],
+  [
+   "coffee cup",
+   13
+  ],
+  [
+   "sandwich",
+   12
+  ],
+  [
+   "bus",
+   11
+  ],
+  [
+   "Anvil",
+   11
+  ]
+ ],
+ "seconds": 122,
+ "rows": [
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "remote control",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "fence",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "Trumpet",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "hexagon",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "aircraft carrier",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "snowman",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "remote control",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cactus",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "saw",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "sandwich",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "scoop",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "hexagon",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bat",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "mermaid",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "cake",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bat",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "grapes",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "sponge",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "stair",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "Trumpet",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hurricane",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "stair",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "stairs",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "cat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "fence",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "aircraft carrier",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pig",
+   "reply": "owl",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "tent",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "stairs",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cake",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "Yoga",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "cake",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "light bulb",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "necklace",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "fence",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grapes",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "Envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bat",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "remote control",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "pliers",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "river",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Toilet",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "sandwich",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "hexagon",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "hexagon",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "keyboard",
+   "reply": "keyboard",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "toaster",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "palm tree",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "aircraft carrier",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bush",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "sandwich",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "cake",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "keyboard",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "Tooth",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "fence",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "sandwich",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "envelope",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "keyboard",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "shovel",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "light bulb",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "keyboard",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "hurricane",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "matches",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "toaster",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "pear",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "shovel",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "shovel",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "sleeping bag",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grapes",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stethoscope",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "hurricane",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "Tooth",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "snowman",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "keyboard",
+   "reply": "keyboard",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "remote control",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "light bulb",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "sandwich",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "hurricane",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "stairs",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "shovel",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "Tooth",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "cat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "hurricane",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "mermaid",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fence",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "matches",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cactus",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "cake",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "jail",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "matches",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "Trumpet",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "hexagon",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "scissors",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bat",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "hexagon",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "Trumpet",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "anvil",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "squiggle",
+   "reply": "squiggle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "anvil",
+   "reply": "anvil",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "trumpet",
+   "reply": "light bulb",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "cloud",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "owl",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "pig",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bat",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sheep",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tractor",
+   "reply": "tractor",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "light bulb",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cake",
+   "reply": "cake",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "stairs",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "hexagon",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "dog",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "tent",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sandwich",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "necklace",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "matches",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "tent",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fence",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bush",
+   "reply": "bush",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sandwich",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "anvil",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "circle",
+   "reply": "circle",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "owl",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "scissors",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "toaster",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pliers",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "coffee cup",
+   "reply": "coffee cup",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "hexagon",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bush",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "garden",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "necklace",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "owl",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "cat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "sandwich",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "palm tree",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "toaster",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stethoscope",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "mermaid",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pig",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "circle",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grass",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "trumpet",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hexagon",
+   "reply": "hexagon",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tiger",
+   "reply": "cactus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "scissors",
+   "reply": "scissors",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "fence",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bottlecap",
+   "reply": "cake",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "aircraft carrier",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "stethoscope",
+   "reply": "stethoscope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "fork",
+   "reply": "fork",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "owl",
+   "reply": "Tooth",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tiger",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "lighter",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "coffee cup",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "river",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "lighter",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "bottlecap",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "lighter",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pear",
+   "reply": "pear",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "mermaid",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grass",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "sheep",
+   "reply": "sheep",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tent",
+   "reply": "Anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "bird",
+   "reply": "bird",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "sleeping bag",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bus",
+   "reply": "bus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "cactus",
+   "reply": "cactus",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "pliers",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stethoscope",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "shovel",
+   "reply": "shovel",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "palm tree",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tooth",
+   "reply": "sleeping bag",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fence",
+   "reply": "knife",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "remote control",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bottlecap",
+   "reply": "bottlecap",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "snowman",
+   "reply": "circle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "garden",
+   "reply": "stair",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "cactus",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "necklace",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "envelope",
+   "reply": "envelope",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tooth",
+   "reply": "Tooth",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "toaster",
+   "reply": "coffee cup",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "pig",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "hurricane",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "grapes",
+   "reply": "grapes",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "swing set",
+   "reply": "anvil",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "stairs",
+   "reply": "stairs",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "tractor",
+   "reply": "bus",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "keyboard",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "mermaid",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "owl",
+   "reply": "bird",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "yoga",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "fork",
+   "reply": "bat",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "bat",
+   "reply": "bush",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "light bulb",
+   "reply": "light bulb",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "toaster",
+   "reply": "fork",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "snowman",
+   "reply": "snowman",
+   "strict": true,
+   "lenient": true
+  },
+  {
+   "label": "jail",
+   "reply": "Envelope",
+   "strict": false,
+   "lenient": false
+  },
+  {
+   "label": "tent",
+   "reply": "squiggle",
+   "strict": false,
+   "lenient": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+﻿1000 test sketches, 50 classes
+.venv\Scripts\python.exe : The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by 
+default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce 
+slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note 
+that this behavior will be extended to all models in a future release.
+At line:1 char:396
++ ... S='ignore'; .venv\Scripts\python.exe -u eval.py --out results\before. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The image proce...future release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+`torch_dtype` is deprecated! Use `dtype` instead!
+W1209 23:38:29.834000 33956 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting 
+will not work for triton kernels
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.37s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.34s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:14<00:00,  7.34s/it]
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` 
+for more details.
+16/1000  strict=0.312  lenient=0.312  4s
+32/1000  strict=0.250  lenient=0.250  6s
+48/1000  strict=0.271  lenient=0.271  8s
+64/1000  strict=0.281  lenient=0.281  10s
+80/1000  strict=0.325  lenient=0.325  11s
+96/1000  strict=0.323  lenient=0.323  13s
+112/1000  strict=0.312  lenient=0.312  15s
+128/1000  strict=0.328  lenient=0.328  17s
+144/1000  strict=0.326  lenient=0.326  19s
+160/1000  strict=0.312  lenient=0.312  21s
+176/1000  strict=0.307  lenient=0.307  23s
+192/1000  strict=0.297  lenient=0.297  25s
+208/1000  strict=0.308  lenient=0.308  26s
+224/1000  strict=0.290  lenient=0.290  28s
+240/1000  strict=0.292  lenient=0.292  30s
+256/1000  strict=0.297  lenient=0.297  32s
+272/1000  strict=0.298  lenient=0.298  34s
+288/1000  strict=0.292  lenient=0.292  36s
+304/1000  strict=0.289  lenient=0.289  38s
+320/1000  strict=0.287  lenient=0.287  39s
+336/1000  strict=0.292  lenient=0.292  41s
+352/1000  strict=0.304  lenient=0.304  43s
+368/1000  strict=0.302  lenient=0.302  45s
+384/1000  strict=0.305  lenient=0.305  47s
+400/1000  strict=0.302  lenient=0.302  49s
+416/1000  strict=0.310  lenient=0.310  50s
+432/1000  strict=0.312  lenient=0.312  52s
+448/1000  strict=0.321  lenient=0.321  54s
+464/1000  strict=0.321  lenient=0.321  56s
+480/1000  strict=0.319  lenient=0.319  58s
+496/1000  strict=0.317  lenient=0.317  60s
+512/1000  strict=0.322  lenient=0.322  62s
+528/1000  strict=0.326  lenient=0.326  63s
+544/1000  strict=0.325  lenient=0.325  66s
+560/1000  strict=0.330  lenient=0.330  67s
+576/1000  strict=0.326  lenient=0.326  69s
+592/1000  strict=0.323  lenient=0.323  71s
+608/1000  strict=0.321  lenient=0.321  73s
+624/1000  strict=0.317  lenient=0.317  75s
+640/1000  strict=0.320  lenient=0.320  77s
+656/1000  strict=0.322  lenient=0.322  79s
+672/1000  strict=0.318  lenient=0.318  80s
+688/1000  strict=0.317  lenient=0.317  82s
+704/1000  strict=0.314  lenient=0.314  84s
+720/1000  strict=0.312  lenient=0.312  86s
+736/1000  strict=0.311  lenient=0.311  88s
+752/1000  strict=0.314  lenient=0.314  90s
+768/1000  strict=0.316  lenient=0.316  92s
+784/1000  strict=0.318  lenient=0.318  94s
+800/1000  strict=0.315  lenient=0.315  96s
+816/1000  strict=0.317  lenient=0.317  97s
+832/1000  strict=0.317  lenient=0.317  99s
+848/1000  strict=0.317  lenient=0.317  101s
+864/1000  strict=0.316  lenient=0.316  103s
+880/1000  strict=0.316  lenient=0.316  105s
+896/1000  strict=0.315  lenient=0.315  107s
+912/1000  strict=0.318  lenient=0.318  109s
+928/1000  strict=0.317  lenient=0.317  111s
+944/1000  strict=0.318  lenient=0.318  112s
+960/1000  strict=0.320  lenient=0.320  114s
+976/1000  strict=0.321  lenient=0.321  116s
+992/1000  strict=0.320  lenient=0.320  118s
+1000/1000  strict=0.319  lenient=0.319  119s
+{
+ "n": 1000,
+ "strict_accuracy": 0.319,
+ "lenient_accuracy": 0.319,
+ "reply_is_a_listed_class": 0.966,
+ "seconds": 122
+}
